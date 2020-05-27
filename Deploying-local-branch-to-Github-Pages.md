@@ -12,9 +12,7 @@ It's simple to setup your fork to deploy to Github pages:
 
 - Jekyll builds the website inside the `/docs` folder, so selecting this option will cause whatever is on your fork's `master` branch to be deployed whenever it is pushed to. 
 
-- However, to deploy a feature branch like this you must merge it into master branch, this is a bit clumsy, awkward and requires much Github dexterity. 
-
-- A more manageable method of deploying a feature branch is to add a `gh-pages` branch to your fork. 
+However, to deploy a feature branch like this you must merge it into master branch, this is a bit clumsy, awkward and requires much Github dexterity. A more manageable method of deploying a feature branch is to add a `gh-pages` branch to your fork. 
 
 ## Deploying off `gh-pages` branch
 
