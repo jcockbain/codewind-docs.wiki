@@ -22,7 +22,7 @@ When a `gh-pages` branch exists on your fork, Github Pages will add the option t
 
 The problem is, Github does not offer the option to deploy the contents of `/docs` from the `gh-pages` branch.
 
-A method to resolve this is to always push only the contents of the `/docs` folder to the `gh-pages` branch. Github Pages will then deploy that. 
+A method to resolve this is to always push only the contents of the `/docs` folder to the `gh-pages` branch. 
 
 > Note: If the whole contents of `codewind-docs` is pushed to the branch, the repo's README is deployed.
 
