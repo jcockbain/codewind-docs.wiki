@@ -14,7 +14,7 @@ It's simple to setup your fork to deploy to Github pages:
 
 However, to deploy a feature branch like this you must merge it into master branch, this is a bit clumsy, awkward and requires much Github dexterity. A more manageable method of deploying a feature branch is to add a `gh-pages` branch to your fork. 
 
-## Deploying off `gh-pages` branch
+## Deploying from `gh-pages` branch
 
 When a `gh-pages` branch exists on your fork, Github Pages will add the option to deploy that instead. This will be seen in the `Source` dropdown described in the previous section.
 
