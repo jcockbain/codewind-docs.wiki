@@ -32,8 +32,11 @@ First, make sure you are on the branch you would like to deploy, otherwise `git 
 
 ```bash
 git subtree split --prefix docs -b gh-pages # creates a local branch with contents of /docs
-git push -f origin gh-pages:gh-pages # force push local branch to remote, which should deploy
+git push -f origin gh-pages:gh-pages # force push local branch to remote
 git branch -D gh-pages # delete the local branch, ready for redeploy
 ```
 
-- Each time these commands are run, the page should be redeployed with the contents of the feature branch at that point.
+Each time these commands are run, the page should be redeployed with the contents of the feature branch at that point.
+
+> Note: You can check the status of your deployment by checking the `environment` section under the `Code` tab on the repo.
+
